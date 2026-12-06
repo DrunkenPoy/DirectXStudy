@@ -52,6 +52,9 @@
     <Filter Include="레스터텍\01.Object\00.Tri\03.Light">
       <UniqueIdentifier>{282a24b5-f79c-449f-a864-53863f1bb987}</UniqueIdentifier>
     </Filter>
+    <Filter Include="레스터텍\01.Object\02. RT">
+      <UniqueIdentifier>{6766253f-3259-4013-9c5d-7e8c327dfcd5}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="SystemClass.h">
@@ -102,6 +105,9 @@
     <ClInclude Include="LightShader.h">
       <Filter>레스터텍\01.Object\00.Tri\03.Light</Filter>
     </ClInclude>
+    <ClInclude Include="BlurShader.h">
+      <Filter>레스터텍\01.Object\02. RT</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="SystemClass.cpp">
@@ -140,6 +146,9 @@
     <ClCompile Include="LightShader.cpp">
       <Filter>레스터텍\01.Object\00.Tri\03.Light</Filter>
     </ClCompile>
+    <ClCompile Include="BlurShader.cpp">
+      <Filter>레스터텍\01.Object\02. RT</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="DirectXStudy.rc">
@@ -173,5 +182,7 @@
     <None Include="light.ps">
       <Filter>레스터텍\02.HLSL\03.Light</Filter>
     </None>
+    <None Include="blur.ps" />
+    <None Include="blur.vs" />
   </ItemGroup>
 </Project>

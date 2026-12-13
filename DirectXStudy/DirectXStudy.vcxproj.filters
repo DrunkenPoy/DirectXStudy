@@ -55,6 +55,9 @@
     <Filter Include="레스터텍\01.Object\02. RT">
       <UniqueIdentifier>{6766253f-3259-4013-9c5d-7e8c327dfcd5}</UniqueIdentifier>
     </Filter>
+    <Filter Include="레스터텍\04.Blur">
+      <UniqueIdentifier>{dc272775-61b7-494a-b0f4-da264c18782a}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="SystemClass.h">
@@ -108,6 +111,9 @@
     <ClInclude Include="BlurShader.h">
       <Filter>레스터텍\01.Object\02. RT</Filter>
     </ClInclude>
+    <ClInclude Include="Blur.h">
+      <Filter>레스터텍\04.Blur</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="SystemClass.cpp">
@@ -148,6 +154,9 @@
     </ClCompile>
     <ClCompile Include="BlurShader.cpp">
       <Filter>레스터텍\01.Object\02. RT</Filter>
+    </ClCompile>
+    <ClCompile Include="Blur.cpp">
+      <Filter>레스터텍\04.Blur</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
